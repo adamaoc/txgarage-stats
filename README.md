@@ -1,3 +1,5 @@
+> Built in 2015. No longer maintained.
+
 # Stats
 
 This README outlines the details of collaborating on this Ember application.
